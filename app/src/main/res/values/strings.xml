@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MacroLens</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_body">Body</string>
+    <string name="action_log">Log</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_favorites">Saved favorites</string>
+    <string name="log_sheet_title">Log</string>
+    <string name="log_sheet_subtitle">Pick what you\'re tracking — food options use AI when configured.</string>
+    <string name="empty_log_title">No entries yet</string>
+    <string name="empty_log_subtitle">Tap Log to add food or a workout</string>
+    <string name="body_header">Body &amp; goals</string>
+    <string name="body_subtitle">Track composition and set calorie and macro targets.</string>
+    <string name="coach_title">AI Progress Coach</string>
+    <string name="coach_subtitle">Generate an insight from your charts, then ask follow-up questions in a dedicated chat.</string>
+    <string name="coach_cta">Generate insight</string>
+    <string name="health_disclaimer">Manual targets are applied across your dashboard. Personalized target calculation starts fresh from your body data and does not use these values. Consult a qualified health professional before changing health targets.</string>
+</resources>

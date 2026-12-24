@@ -1,0 +1,6 @@
+{
+  "name": "MacroLens",
+  "description": "100% local AI calorie and macro tracker with live video food analysis, Indian cuisine intelligence, and cheat-meal weekly budgeting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#FF0F1117</color>
+    <color name="surface_dark">#FF1A1D26</color>
+    <color name="primary_periwinkle">#FFB8C8FF</color>
+    <color name="fab_blue">#FF1A56DB</color>
+</resources>
